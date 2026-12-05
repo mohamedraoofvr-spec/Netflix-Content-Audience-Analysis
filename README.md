@@ -1,5 +1,9 @@
 # 🎬 Netflix Content & Audience Analysis | End-to-End Data Analytics Project
 
+### 📊 Power BI Executive Dashboard
+![Netflix Power BI Dashboard](Netflix_Dash.png)
+
+### 🐍 Python Exploratory Data Analysis
 ![Netflix EDA Summary](netflix_eda_summary.png)
 
 ## 📌 Project Overview
@@ -28,6 +32,7 @@ An end-to-end data analytics project analyzing Netflix’s global catalog of 8,7
 * notebooks/ — Python Jupyter Notebook (01_Netflix_Cleaning_And_EDA.ipynb) for data cleaning and EDA.
 * Sql/ — MySQL scripts (Netflix_Content_Analysis.sql) for database structuring and business analysis.
 * power bi/ — Interactive Power BI Desktop file (Netflix_content_Analysis.pbix).
+* Netflix_Dash.png — Executive Overview Dashboard preview built in Power BI.
 * netflix_eda_summary.png — Visual summary from Exploratory Data Analysis.
 
 ---
